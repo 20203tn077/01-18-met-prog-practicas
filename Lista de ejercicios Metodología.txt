@@ -1,0 +1,32 @@
+1.- Suma de dos números
+2.- Imprimir nombre
+3.- Promedio de 3 calificaciones
+4.- Calcular edad de persona con año de nacimiento
+5.- Calcular para una tortilleria el total a pagar por cliente
+6.- Calcular la ganancia por invertir en un banco durante un año
+7.- Cuadrado de número
+8.- 27% de número
+9.- Aplicar descuento del 15% e imprimir total a pagar y descuento
+10.- Calcular porcentaje de hombres y de mujeres en un grupo
+11.- Calcular calificación de metodología con 3 examenes parciales
+12.- Calcular nuevo salario de un obrero
+13.- Calcular area de círculo
+14.- Calcular cubo de número
+15.- Convertir metros a pies y pulgadas
+16.- Convertir kilos a gramos y toneladas
+17.- Perimetro de círculo, cuadrado y rectángulo
+18.- Imprimir cuatrimestre
+19.- Imprimir carrera y cuatrimestre
+20.- Imprimir turno, carrera y cuatrimestre
+21.- Premios de una tombola de supermercado
+22.- Imprimir tipo y color de automovil
+23.- Sistema para cine
+24.- Calcular promedio individual y general (While)
+25.- Calcular total a pagar e ingreso total de supermercado (While)
+26.- Calcular suma de números dentro de un rango (Do while)
+27.- Calcular salario semanal (Do while)
+28.- Sistema para cine (Do while)
+29.- Promedio de alumno
+30.- Promedio de 10 alumnos (For)
+31.- Cuadrado y cubo de 10 números (For)
+ 
